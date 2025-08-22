@@ -1,0 +1,150 @@
+816,accept,acknowledge,0.38747886
+957,accept,recommend,0.38055184
+809,agree,argue,0.28513962
+911,agree,please,0.22359318
+242,alcohol,cocktail,0.23963122
+697,alcohol,wine,0.40533084
+2066,announcement,news,0.435091
+2164,announcement,effort,0.25990686
+14,terrible,bad,0.36885527
+51,great,bad,0.14943238
+176,beach,seashore,0.53353137
+402,beach,sea,0.35604915
+278,beer,alcohol,0.3144902
+279,beer,beverage,0.5025853
+883,begin,quit,0.24550599
+966,begin,go,0.34007043
+633,car,elevator,0.14973418
+2026,car,automobile,0.5595024
+2030,coast,shore,0.54273957
+2154,coast,forest,0.29167044
+726,doctor,temper,0.11017481
+2008,doctor,nurse,0.42540914
+772,dollar,people,0.1606845
+2081,dollar,buck,0.17976218
+189,door,doorway,0.4474819
+496,door,floor,0.46906647
+24,dumb,foolish,0.41626212
+50,dumb,intelligent,0.26271233
+2018,football,soccer,0.6834892
+2019,football,basketball,0.676564
+121,friend,buddy,0.40853375
+709,friend,mother,0.4401766
+813,give,lend,0.3455282
+977,give,steal,0.27726367
+248,god,devil,0.2448063
+264,god,spirit,0.3717592
+7,happy,glad,0.46737498
+27,happy,angry,0.32992986
+3,hard,difficult,0.45989302
+5,hard,easy,0.46904734
+203,house,apartment,0.44377324
+261,house,key,0.20318864
+791,ignore,avoid,0.3254403
+989,ignore,explore,0.26998246
+440,journey,conquest,0.18098763
+593,journey,trip,0.6089476
+819,keep,possess,0.24864398
+932,keep,borrow,0.24536014
+19,large,huge,0.48408002
+110,large,flexible,0.23721756
+823,leave,go,0.30755764
+842,leave,remain,0.40798527
+2039,money,dollar,0.34920523
+2149,money,operation,0.14994991
+117,plane,airport,0.45189524
+125,plane,jet,0.42609823
+155,river,stream,0.41817588
+373,river,valley,0.5575008
+62,sly,clever,0.5029083
+105,sly,tough,0.2538959
+2786,smart,intelligent,0.17671163
+16,smart,dumb,0.32338628
+274,stomach,waist,0.31770194
+774,stomach,bedroom,0.25741553
+642,student,professor,0.37333944
+2010,student,pupil,0.3569693
+542,task,job,0.31606543
+728,task,woman,0.17711632
+622,teacher,instructor,0.45378092
+623,teacher,rabbi,0.24844809
+2000,tiger,cat,0.22433227
+2001,tiger,tiger,1.0000001
+354,wealth,poverty,0.32224208
+501,wealth,abundance,0.22908376
+10,weird,strange,0.49837336
+34,weird,normal,0.121378236
+342,wood,paper,0.14513473
+2012,wood,forest,0.33710766
+3005,college graduate,teacher,0.23399846
+3006,college graduate,job,0.09588348
+3007,girl,teenage couple,0.14905532
+3008,cat,teenage couple,0.18509483
+4009,benchmark,desk,0.112087026
+4010,benchmark,result,0.25390437
+178,bad,immoral,0.24092248
+179,bad,great,0.14943238
+132,media,radio,0.47044587
+133,media,trading,0.25950396
+45,bird,hen,0.32469052
+4011,bird,man,0.22626898
+168,woman,wife,0.53510255
+169,woman,fur,0.17433861
+159,take,possess,0.2167062
+160,take,leave,0.40838063
+6001,area,region,0.56462955
+6002,area,corner,0.31634218
+66,boy,lad,0.34229183
+63,boy,partner,0.19248545
+712,mortgage,funding,0.5189163
+713,mortgage,timber,0.21489589
+714,puddle,waterworks,0.22004545
+715,puddle,excavation,0.31754825
+718,gypsum,limestone,0.5140802
+719,gypsum,wharf,0.49232763
+722,antipositivism ,positive,0.16279317
+723,antipositivism ,negativism,1.0000001
+724,unthoughtful,thoughtless,0.3963807
+725,unthoughtful,happy,0.1585045
+746,arranged,dearranged,0.17404093
+727,distrubed,dearranged,1.0000001
+730,replaster ,plaster,0.09977167
+729,replaster ,grass,0.26251835
+734,ship canal,barge canal,1.0000001
+735,ship canal,pencil,0.13770391
+736,storm surge,flood relief,1.0000001
+737,storm surge,sunny,0.15934688
+738,water transport,water supply,1.0000001
+739,water transport,desert,0.17353494
+740,timber bridge,ship,0.12521756
+741,timber bridge,printer,0.20679829
+744,high school,student,0.17380528
+745,high school,green,0.27409682
+94,chief executive officer,boss,0.123927414
+95,chief executive officer,daughter,0.25259382
+148,street,alley,0.33835107
+149,street,car,0.2928929
+115,king,rook,0.17049271
+6007,king,cabbage,0.12564819
+129,meat,bacon,0.2743219
+131,meat,bread,0.53706384
+136,operation,money,0.14994991
+137,diamond,money,0.16405298
+400,crime,violation,0.27335426
+5010,crime,radio,0.13797176
+41,belief,impression,0.122106284
+42,belief,flower,0.07488864
+901,drink,ear,0.16309212
+902,drink,water,0.39742514
+363,orthodontist,doctor,0.45349386
+6003,temper,doctor,0.11017481
+828,forget,dismiss,0.16668534
+5011,forget,remember,0.5030266
+5012,lunch,meal,0.3649649
+5013,lunch,desk,0.32878292
+5014,pharmacy,journalism,0.3480422
+5015,pharmacy,medicine,0.535463
+5016,biographer,life,0.33349925
+5017,biographer,king,0.29643565
+5018,kidney,coffin,0.28899187
+5019,kidney,body,0.25743788
